@@ -164,3 +164,37 @@ Dedicated Server has been started
     }
 }
 ```
+
+## Golang callback example app
+
+Very simple application in golang to receive the callback request and print the payload.
+
+```golang
+package main
+
+import (
+	"fmt"
+	"io"
+	"log"
+	"net/http"
+	"os"
+)
+
+func handlePost(w http.ResponseWriter, req *http.Request) {
+	if req.Method != http.MethodPost {
+		w.WriteHeader(http.StatusBadRequest)
+	}
+
+	defer req.Body.Close()
+
+	buf, _ := io.ReadAll(req.Body)
+	fmt.Printf("%s\n", string(buf))
+	w.WriteHeader(http.StatusOK)
+}
+
+func main() {
+	host := os.Args[1]
+	http.HandleFunc("/callback", handlePost)
+	log.Fatal(http.ListenAndServe(host, nil))
+}
+```
