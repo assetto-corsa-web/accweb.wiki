@@ -1,3 +1,5 @@
+If enabled, make a `POST` HTTP request to the configured urls when the configured events happend.
+
 ## Configuration
 
 ```yaml
