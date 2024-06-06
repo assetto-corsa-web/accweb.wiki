@@ -1,9 +1,4 @@
-# Configuration file
-
 ```yaml
-# accweb server and application configuration.
-# https://github.com/assetto-corsa-web/accweb
-
 webserver:
   # Sets the host and port.
   # Port 80 is the default port for web servers and might be blocked on your maschine.
