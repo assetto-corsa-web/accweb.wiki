@@ -18,6 +18,7 @@ callback:
     - "instance_live_new_lap"
     - "instance_live_session_phase_changed"
     - "instance_live_new_damage_zone"
+    - "instance_live_reseting_race_weekend"
 ```
 
 ## Events
@@ -161,6 +162,85 @@ Dedicated Server has been started
         "carID": 1008,
         "raceNumber": 888,
         "carModel": 24
+    }
+}
+```
+
+### instance_live_reseting_race_weekend
+
+```json
+{
+    "eventName": "instance_live_reseting_race_weekend",
+    "timestamp": "2024-06-07T19:24:28.292786973Z",
+    "instanceId": "1714097074",
+    "instanceName": "Server name (by accweb)",
+    "track": "spa",
+    "udpPort": 9600,
+    "tcpPort": 9600,
+    "nrDrivers": 5,
+    "data": {
+        "live": {
+            "1001": {
+                "carID": 1001,
+                "raceNumber": 999,
+                "carModel": 22,
+                "drivers": [
+                    {
+                        "playerName": "Joe  Siffert",
+                        "playerID": "S99999999999999999"
+                    }
+//                  , { ... }
+                ],
+                "currentDriver": {
+                    "playerName": "Joe  Siffert",
+                    "playerID": "S99999999999999999"
+                },
+                "fuel": 11,
+                "position": 3,
+                "nrLaps": 9,
+                "bestLapMS": 141967,
+                "lastLapMS": 194437,
+                "lastLapTimestampMS": 73720723,
+                "laps": [
+                    {
+                        "driverIndex": 0,
+                        "lapTimeMS": 603557,
+                        "timestampMS": 72526299,
+                        "flags": 0,
+                        "s1": "8:22:442",
+                        "s1MS": 502442,
+                        "s2": "1:03:225",
+                        "s2MS": 63225,
+                        "s3": "0:37:890",
+                        "s3MS": 37890,
+                        "fuel": 43,
+                        "hasCut": false,
+                        "inLap": false,
+                        "outLap": false,
+                        "sessionOver": false
+                    }
+//                  , { ... }
+                ],
+                "currLap": {
+                    "driverIndex": 0,
+                    "lapTimeMS": 2147483647,
+                    "timestampMS": 73720723,
+                    "flags": 0,
+                    "s1": "1:32:475",
+                    "s1MS": 92475,
+                    "s2": "1:03:940",
+                    "s2MS": 63940,
+                    "s3": "0:38:022",
+                    "s3MS": 38022,
+                    "fuel": 0,
+                    "hasCut": false,
+                    "inLap": false,
+                    "outLap": false,
+                    "sessionOver": false
+                }
+            }
+//          , { ... }
+        }    
     }
 }
 ```
