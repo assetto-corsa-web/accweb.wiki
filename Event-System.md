@@ -241,6 +241,84 @@ Dedicated Server has been started
 }
 ```
 
+
+### instance_live_session_changed
+
+```json
+{
+    "eventName": "instance_live_session_changed",
+    "timestamp": "2024-06-07T19:24:28.292786973Z",
+    "instanceId": "1714097074",
+    "instanceName": "Server name (by accweb)",
+    "track": "spa",
+    "udpPort": 9600,
+    "tcpPort": 9600,
+    "nrDrivers": 5,
+    "data": {
+        "oldSession": "Qualifying",
+        "session": "Race",
+        "live": {
+            "1001": {
+                "raceNumber": 999,
+                "carModel": 22,
+                "drivers": [
+                    {
+                        "playerName": "Joe  Siffert",
+                        "playerID": "S99999999999999999"
+                    }
+                ],
+                "currentDriver": {
+                    "playerName": "Joe  Siffert",
+                    "playerID": "S99999999999999999"
+                },
+                "fuel": 11,
+                "position": 3,
+                "nrLaps": 9,
+                "bestLapMS": 141967,
+                "lastLapMS": 194437,
+                "lastLapTimestampMS": 73720723,
+                "laps": [
+                    {
+                        "driverIndex": 0,
+                        "lapTimeMS": 603557,
+                        "timestampMS": 72526299,
+                        "flags": 0,
+                        "s1": "8:22:442",
+                        "s1MS": 502442,
+                        "s2": "1:03:225",
+                        "s2MS": 63225,
+                        "s3": "0:37:890",
+                        "s3MS": 37890,
+                        "fuel": 43,
+                        "hasCut": false,
+                        "inLap": false,
+                        "outLap": false,
+                        "sessionOver": false
+                    }
+                ],
+                "currLap": {
+                    "driverIndex": 0,
+                    "lapTimeMS": 2147483647,
+                    "timestampMS": 73720723,
+                    "flags": 0,
+                    "s1": "1:32:475",
+                    "s1MS": 92475,
+                    "s2": "1:03:940",
+                    "s2MS": 63940,
+                    "s3": "0:38:022",
+                    "s3MS": 38022,
+                    "fuel": 0,
+                    "hasCut": false,
+                    "inLap": false,
+                    "outLap": false,
+                    "sessionOver": false
+                }
+            }
+        }    
+    }
+}
+```
+
 ## Golang callback example app
 
 Very simple application in golang to receive the callback request and print the payload.
