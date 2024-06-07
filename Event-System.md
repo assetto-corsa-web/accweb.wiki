@@ -181,7 +181,6 @@ Dedicated Server has been started
     "data": {
         "live": {
             "1001": {
-                "carID": 1001,
                 "raceNumber": 999,
                 "carModel": 22,
                 "drivers": [
@@ -189,7 +188,6 @@ Dedicated Server has been started
                         "playerName": "Joe  Siffert",
                         "playerID": "S99999999999999999"
                     }
-#                   , { ... }
                 ],
                 "currentDriver": {
                     "playerName": "Joe  Siffert",
@@ -219,7 +217,6 @@ Dedicated Server has been started
                         "outLap": false,
                         "sessionOver": false
                     }
-#                   , { ... }
                 ],
                 "currLap": {
                     "driverIndex": 0,
@@ -239,7 +236,6 @@ Dedicated Server has been started
                     "sessionOver": false
                 }
             }
-#           , { ... }
         }    
     }
 }
