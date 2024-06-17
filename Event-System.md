@@ -7,9 +7,9 @@ callback:
   enabled: false
   clients:
     # simple example (enabled, no http headers and all events)
-    - url: "http://localhost:3000/callback1"
+    - url: "http://localhost:3000/callback"
     # complete example (enabled, with custom headers and few events)
-    - url: "http://localhost:3000/callback2"
+    - url: "http://localhost:3001/callback"
       enabled: true
       headers:
         "some-header": "aabbcc"
@@ -24,7 +24,7 @@ callback:
         # - "instance_live_reseting_race_weekend"
         # - "instance_live_session_changed"
     # disabled client
-    - url: "http://localhost:3000/callback3"
+    - url: "http://localhost:3003/callback3"
       enabled: false
 ```
 
