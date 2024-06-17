@@ -62,6 +62,9 @@ cors:
 log:
   with_timestamp: true
 
+# Event System configuration.
+#
+# More info: https://github.com/assetto-corsa-web/accweb/wiki/Event-System
 callback:
   enabled: false
   clients:
