@@ -16,13 +16,6 @@ callback:
       events:
         - "instance_started"
         - "instance_stopped"
-        # - "instance_live_new_driver"
-        # - "instance_live_remove_connection"
-        # - "instance_live_new_lap"
-        # - "instance_live_session_phase_changed"
-        # - "instance_live_new_damage_zone"
-        # - "instance_live_reseting_race_weekend"
-        # - "instance_live_session_changed"
     # disabled client
     - url: "http://localhost:3003/callback3"
       enabled: false
