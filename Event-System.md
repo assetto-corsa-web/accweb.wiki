@@ -11,6 +11,7 @@ Available events:
 - "instance_live_reseting_race_weekend"
 - "instance_live_session_changed"
 - "instance_live_chat"
+- "instance_live_ping_spike"
 
 ## Configuration
 
@@ -347,6 +348,27 @@ Dedicated Server has been started
         "playerName": "Mika azantzinen",
         "playerID": "S99999999999999999",
         "message": "hello everybody!"
+    }
+}
+```
+
+### instance_live_ping_spike
+```json
+{
+    "eventName": "instance_live_ping_spike",
+    "timestamp": "2024-06-06T15:44:45.008711783Z",
+    "instanceId": "1714097074",
+    "instanceName": "Server name (by accweb)",
+    "track": "spa",
+    "udpPort": 9600,
+    "tcpPort": 9600,
+    "nrDrivers": 4,
+    "data": {
+        "playerName": "Mika azantzinen",
+        "playerID": "S99999999999999999",
+        "ping":496,
+        "avg":62,
+        "capped":186
     }
 }
 ```
