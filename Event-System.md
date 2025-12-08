@@ -10,6 +10,7 @@ Available events:
 - "instance_live_new_damage_zone"
 - "instance_live_reseting_race_weekend"
 - "instance_live_session_changed"
+- "instance_live_chat"
 
 ## Configuration
 
@@ -327,6 +328,25 @@ Dedicated Server has been started
                 }
             }
         }    
+    }
+}
+```
+
+### instance_live_chat
+```json
+{
+    "eventName": "instance_live_chat",
+    "timestamp": "2024-06-06T15:44:45.008711783Z",
+    "instanceId": "1714097074",
+    "instanceName": "Server name (by accweb)",
+    "track": "spa",
+    "udpPort": 9600,
+    "tcpPort": 9600,
+    "nrDrivers": 4,
+    "data": {
+        "playerName": "Mika azantzinen",
+        "playerID": "S99999999999999999",
+        "message": "hello everybody!"
     }
 }
 ```
